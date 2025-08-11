@@ -1,0 +1,14 @@
+{
+  "name": "prime-mates-board-club",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "license": "ISC",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [],
+  "author": ""
+}
